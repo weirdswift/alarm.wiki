@@ -1,1 +1,1 @@
-Welcome to the alarm wiki!
+Welcome to the Alarm wiki!
